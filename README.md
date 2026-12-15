@@ -63,35 +63,37 @@ Naturally, I spent all those hours writing my own Kotlin Multiplatform library f
 
 *Because screenshots weren't physical enough.*
 
-I wanted a 3D-printed figure of **my** Destiny 2 Guardian on my shelf, wearing the exact gear I'd spent hours picking out. And when a pose is going to be permanent, you get a little picky.
+I wanted **my** Destiny 2 Guardian on my shelf, wearing the exact gear I'd spent hours picking out.
 
-So I built **my own 3D viewer and skeletal pose editor**. Look up your Guardian by Bungie name and Ghostprint automatically fits the equipped armour to a **72-node skeleton**. You can start posing straight away, without rigging a single bone yourself.
+The first figure I 3D printed was a friend's Guardian. **His character, in his gear, on his shelf.** The perfect Christmas present.
 
-Raise an arm and the elbow, wrist and fingers follow. Turn the head and the neck shares the rotation. Select a hand and the viewer zooms in. You can bend just the last joint of the little finger, one degree at a time, and watch the gauntlet move with it.
-
-> **Twenty controls per hand. Just for the fingers.**<br>
-> Yes, I'm the guy who complained about three extra clicks.
-
-The first figure I actually printed was a friend's Guardian. **His character, in his gear, on his shelf.** The perfect Christmas present.
-
-He plays the one class I absolutely cannot stand. And out of all the colours in Destiny 2, he picked black and dark grey.
+He plays the one class I absolutely cannot stand. His entire colour palette? Black and dark grey.
 
 **I loved making it for him. I hated what I'd made.**
 
-By the time I'd “finished” painting the first version, I was embarrassed to give it to him. It looked flat and boring. And for once, I couldn't blame his taste in shaders.
+When I “finished” painting version one, it looked so flat and boring I was embarrassed to give it to him. For once, I couldn't blame his taste in shaders.
 
-So I put down the brush and went back to the code.
-
-It turns out a lot of the ridges and engravings on his armour only existed in the game's *normal maps*. Light caught them on screen, but my brush had nothing to catch on. Ghostprint now turns that detail into **real, printable surface relief**.
+So I put down the brush and went back to the code. Now the engravings that catch the light on screen can catch a dry brush, too.
 
 <details>
 <summary><strong>So how much software did you write for one Christmas present?</strong></summary>
 
-The fun part was discovering that the bone numbers in Destiny 2's armour match the player skeleton from **the first Destiny**. Ghostprint reads the weights stored in the armour to work out how much each bone should move each point on the mesh.
+It could have been a simple Python script. Download the models, export them to Blender, run it once. Nothing fancy.
 
-- **The viewer** runs inside a Kotlin and Compose Multiplatform desktop app. I built a native OpenGL renderer for Windows and a three.js version for macOS and Linux.
-- **The pose editor** lets you drag anatomical handles, mirror edits and save poses or individual hand gestures. Twist the torso and Ghostprint distributes the turn across three spine bones. Even the hips, knees and ankles have manual controls, though those edits are preview-only for now.
-- **The print pipeline** runs Blender in the background. Pick the height of your display figure or scale it down to miniature size. Prepare a single STL for resin or FDM, or split compatible poses into parts with keyed connectors.
+Instead, I thought, *“While I'm at it, why not write my own OpenGL rendering library?”*
+
+That gave me **my own 3D viewer**. Then I got picky about the pose.
+
+So I built a **skeletal pose editor**. Pick a Guardian by Bungie name and Ghostprint automatically fits the armour to a skeleton with **72 (!) bones**. You can pose the figure joint by joint, mirror movements, save gestures and bend just the tip of your Guardian's little finger by a single degree.
+
+> **“Just” 20 controls per hand. For the fingers alone.**<br>
+> Yes, I'm the guy who complained about three extra clicks.
+
+Those engravings? They were hiding in the game's *normal maps*. Ghostprint turns that detail into **real, printable relief**.
+
+Pick a height for your display figure or scale it down to miniature size. Blender prepares the STL for resin or FDM in the background. For supported poses, Ghostprint automatically works out where to cut, splits the figure and generates matching keyed connectors wherever there's room.
+
+And of course, it had to look sexy and be easy to use. Which is how I ended up building a **desktop app in Kotlin and Compose Multiplatform** instead of a script I'd run once.
 
 </details>
 
@@ -116,9 +118,13 @@ Need a hand with a project or training for your team? [Let's talk.](https://droi
   <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=CaptnBlubber&layout=compact&hide_border=true&theme=transparent" alt="Most used programming languages" />
 </p>
 
+<sub>Yes, I'm embarrassed about the 7.58% Java. That's the fossil record from the dark ages before Kotlin was born. Remember that museum? This is my exhibit.</sub>
+
 ## ☕ Fuel my next obsession
 
 If you spot three clicks I could save you, [let me know on Instagram](https://www.instagram.com/captnblubber). I clearly have the time.
+
+If I've already saved you three, you can [buy me a coffee on Ko-fi](https://ko-fi.com/captnblubber).
 
 [Twitch](https://www.twitch.tv/captnblubber) · [Instagram](https://www.instagram.com/captnblubber) · [GitHub projects](https://github.com/CaptnBlubber?tab=repositories) · [Droid Dojo](https://droid-dojo.ninja)
 
