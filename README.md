@@ -63,9 +63,16 @@ Naturally, I spent all those hours writing my own Kotlin Multiplatform library f
 
 *Because screenshots weren't physical enough.*
 
-I wanted a figure of **my** Destiny 2 Guardian on my shelf, wearing the exact gear I'd spent hours picking out.
+I wanted a 3D-printed figure of **my** Destiny 2 Guardian on my shelf, wearing the exact gear I'd spent hours picking out. And when a pose is going to be permanent, you get a little picky.
 
-But the first figure I 3D printed with Ghostprint was a friend's Guardian. **His character, in his gear, on his shelf.** The perfect Christmas present.
+So I built **my own 3D viewer and skeletal pose editor**. Look up your Guardian by Bungie name and Ghostprint automatically fits the equipped armour to a **72-node skeleton**. You can start posing straight away, without rigging a single bone yourself.
+
+Raise an arm and the elbow, wrist and fingers follow. Turn the head and the neck shares the rotation. Select a hand and the viewer zooms in. You can bend just the last joint of the little finger, one degree at a time, and watch the gauntlet move with it.
+
+> **Twenty controls per hand. Just for the fingers.**<br>
+> Yes, I'm the guy who complained about three extra clicks.
+
+The first figure I actually printed was a friend's Guardian. **His character, in his gear, on his shelf.** The perfect Christmas present.
 
 He plays the one class I absolutely cannot stand. And out of all the colours in Destiny 2, he picked black and dark grey.
 
@@ -75,20 +82,16 @@ By the time I'd “finished” painting the first version, I was embarrassed to 
 
 So I put down the brush and went back to the code.
 
-In the game, light catches all these little ridges and engravings in the armour. On the first print, a lot of them simply weren't there. They only existed in *normal maps*, which let the game light a flat surface as if it had texture.
-
-Ghostprint now turns that information into **real, printable surface relief**. A raised seam on screen becomes an edge I can actually catch with a dry brush.
-
-The desktop app even generates a full-colour painting reference. *Both colours. From three angles.*
+It turns out a lot of the ridges and engravings on his armour only existed in the game's *normal maps*. Light caught them on screen, but my brush had nothing to catch on. Ghostprint now turns that detail into **real, printable surface relief**.
 
 <details>
 <summary><strong>So how much software did you write for one Christmas present?</strong></summary>
 
-Ghostprint is a **desktop app built with Kotlin and Compose Multiplatform**. Blender runs in the background.
+The fun part was discovering that the bone numbers in Destiny 2's armour match the player skeleton from **the first Destiny**. Ghostprint reads the weights stored in the armour to work out how much each bone should move each point on the mesh.
 
-- **Find your Guardian** by Bungie name. See your equipped gear in 3D, try different armour and ornaments, or experiment with a third colour.
-- **Pose the figure** down to individual fingers. Save poses and hand gestures for later. For kneeling poses, Ghostprint can even adjust cloaks and robes to sit on the floor.
-- **Prepare the print** for resin or FDM. Pick the height of your display figure, or scale it down to miniature size. Export a single STL or, where the pose allows it, split the figure into parts with keyed connectors.
+- **The viewer** runs inside a Kotlin and Compose Multiplatform desktop app. I built a native OpenGL renderer for Windows and a three.js version for macOS and Linux.
+- **The pose editor** lets you drag anatomical handles, mirror edits and save poses or individual hand gestures. Twist the torso and Ghostprint distributes the turn across three spine bones. Even the hips, knees and ankles have manual controls, though those edits are preview-only for now.
+- **The print pipeline** runs Blender in the background. Pick the height of your display figure or scale it down to miniature size. Prepare a single STL for resin or FDM, or split compatible poses into parts with keyed connectors.
 
 </details>
 
