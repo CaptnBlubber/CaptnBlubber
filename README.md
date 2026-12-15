@@ -5,13 +5,13 @@
 Freelance Android architect & trainer. Gamer. Maker. Professional overengineer.
 
 <p>
-  <img src="assets/bavaria.svg" width="30" height="18" align="middle" alt="Bavarian flag">&nbsp;Bavaria,&nbsp;Germany
-  &nbsp;·&nbsp;
-  <a href="https://droid-dojo.ninja"><img src="assets/droid-dojo.png" width="50" height="22" align="middle" alt="">&nbsp;Droid&nbsp;Dojo</a>
-  &nbsp;·&nbsp;
-  <a href="https://www.twitch.tv/captnblubber"><img src="assets/twitch.png" width="20" height="20" align="middle" alt="">&nbsp;Twitch</a>
-  &nbsp;·&nbsp;
-  <a href="https://www.instagram.com/captnblubber"><img src="assets/instagram.png" width="20" height="20" align="middle" alt="">&nbsp;Instagram</a>
+  <img src="assets/bavaria.svg" width="37" height="22" align="texttop" alt="Bavarian flag">&nbsp;Bavaria,&nbsp;Germany
+  &ensp;
+  <a href="https://droid-dojo.ninja"><img src="assets/droid-dojo.png" width="50" height="22" align="texttop" hspace="5" alt="">Droid&nbsp;Dojo</a>
+  &ensp;
+  <a href="https://www.twitch.tv/captnblubber"><img src="assets/twitch.png" width="22" height="22" align="texttop" hspace="5" alt="">Twitch</a>
+  &ensp;
+  <a href="https://www.instagram.com/captnblubber"><img src="assets/instagram.png" width="22" height="22" align="texttop" hspace="5" alt="">Instagram</a>
 </p>
 
 ## 🤔 Why I build things
@@ -59,7 +59,7 @@ Jokes aside, I relied on that library for a long time. To everyone who built and
 
 Naturally, I spent all those hours writing my own Kotlin Multiplatform library for the Twitch API. It covers Helix, EventSub and IRC.
 
-### <img src="assets/ghostprint.svg" width="24" height="24" align="middle" alt="Gold diamond with a G"> Ghostprint
+### <img src="assets/ghostprint.svg" width="28" height="28" align="texttop" alt="Gold diamond with a G"> Ghostprint
 
 *Because screenshots weren't physical enough.*
 
@@ -105,7 +105,7 @@ I'm taking a little break from [streaming](https://www.twitch.tv/captnblubber), 
 
 ## 🥷 What I do professionally
 
-Through [Droid Dojo](https://droid-dojo.ninja), I work with teams on Android architecture, write production code alongside them and teach hands-on workshops.
+I work with teams on Android architecture, write production code alongside them and teach hands-on workshops.
 
 Need a hand with a project or training for your team? [Let's talk.](https://droid-dojo.ninja/#contact)
 
@@ -118,7 +118,7 @@ Need a hand with a project or training for your team? [Let's talk.](https://droi
 
 ## ☕ Fuel my next obsession
 
-If you spot three clicks I could save you, [let me know](https://twitter.com/CaptnBlubber). I clearly have the time.
+If you spot three clicks I could save you, [let me know on Instagram](https://www.instagram.com/captnblubber). I clearly have the time.
 
 [Twitch](https://www.twitch.tv/captnblubber) · [Instagram](https://www.instagram.com/captnblubber) · [GitHub projects](https://github.com/CaptnBlubber?tab=repositories) · [Droid Dojo](https://droid-dojo.ninja)
 
